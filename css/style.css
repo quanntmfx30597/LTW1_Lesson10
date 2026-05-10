@@ -1,0 +1,72 @@
+body {
+  background-color: #d9d9d9;
+  font-family: Arial, sans-serif;
+}
+
+table {
+  width: 100%;
+  border-spacing: 10px;
+}
+
+td {
+  width: 25%;
+  height: 260px;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+#start {
+  background-color: white;
+  color: blue;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#green {
+  background-color: green;
+}
+
+#orange {
+  background-color: orange;
+}
+
+#red {
+  background-color: red;
+}
+
+#pink {
+  background-color: hotpink;
+}
+
+#brown {
+  background-color: brown;
+}
+
+#purple {
+  background-color: purple;
+}
+
+h1 {
+  font-size: 35px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+h4 {
+  font-style: italic;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.5;
+}
